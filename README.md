@@ -38,8 +38,8 @@
 
 ### 📊 GITHUB STATS
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=santhosh-kboffl&show_icons=true&bg_color=0d1117&title_color=C6FF00&text_color=F4F4F0&icon_color=00E5FF&border_color=C6FF00&border_radius=8" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-kboffl&layout=compact&bg_color=0d1117&title_color=C6FF00&text_color=F4F4F0&border_color=00E5FF&border_radius=8" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=santhosh-kboffl&show_icons=true&bg_color=0d1117&title_color=C6FF00&text_color=F4F4F0&icon_color=00E5FF&border_color=C6FF00&border_radius=8" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=santhosh-kboffl&layout=compact&bg_color=0d1117&title_color=C6FF00&text_color=F4F4F0&border_color=00E5FF&border_radius=8" />
 </p>
 
 <p align="center">
@@ -97,10 +97,10 @@
 
 <!-- FOOTER SOCIAL BUTTONS -->
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-C6FF00?style=for-the-badge&logo=linkedin&logoColor=000000" /></a>
-  <a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/INSTAGRAM-00E5FF?style=for-the-badge&logo=instagram&logoColor=000000" /></a>
-  <a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/PORTFOLIO-C6FF00?style=for-the-badge&logo=vercel&logoColor=000000" /></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/GMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=000000" /></a>
+  <a href="https://www.linkedin.com/in/santhosh-balasubramanian-698b4930a/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-C6FF00?style=for-the-badge&logo=linkedin&logoColor=000000" /></a>
+  <a href="https://www.instagram.com/the_name_is_sandy007/" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-00E5FF?style=for-the-badge&logo=instagram&logoColor=000000" /></a>
+  <a href="https://github.com/santhosh-kboffl" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-C6FF00?style=for-the-badge&logo=vercel&logoColor=000000" /></a>
+  <a href="mailto:santhosh.kboffl@gmail.com"><img src="https://img.shields.io/badge/GMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=000000" /></a>
 </p>
 
 <!--
